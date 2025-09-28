@@ -1,1 +1,1 @@
-My first Git-it file
+Hello, this is my first line.
